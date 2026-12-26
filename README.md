@@ -43,8 +43,6 @@ This is not an internal tool. It is the customer-facing frontend for [Edit Theor
 | **Book** | A form that asks for different fields depending on the category |
 | **Status** | Polls the backend until the booking is confirmed or declined |
 
-> Wireframes above are illustrative. Swap in real screenshots or a short GIF once captured.
-
 ## What's live and what's simulated
 
 Nothing here is quietly faked. Two pieces are built end to end but intentionally simulated in the public demo, and the UI says so too.
@@ -98,7 +96,6 @@ Most automation work is invisible: a workflow humming in the background that onl
 
 - [ ] Onboard a real restaurant partner and switch on WhatsApp confirmation
 - [ ] Activate Google Places discovery
-- [ ] Real screenshots and a short demo GIF in this README
 
 ---
 
