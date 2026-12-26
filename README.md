@@ -1,26 +1,9 @@
-<div align="center">
-
-<img src="./assets/banner.svg" alt="Edit Theory Concierge" width="100%" />
-
-<br/>
-
-<img src="./edit-theory-concierge-logo.png" width="96" alt="Edit Theory Concierge logo" />
-
 # Edit Theory Concierge
 
 **One booking flow for every local business.**  
 Search a venue, book it, watch the status resolve to a real confirmation email.
 
-![React](https://img.shields.io/badge/React-6C151E?style=for-the-badge&labelColor=6C151E&logo=react&logoColor=F5DABF)
-![TypeScript](https://img.shields.io/badge/TypeScript-6C151E?style=for-the-badge&labelColor=6C151E&logo=typescript&logoColor=F5DABF)
-![Tailwind](https://img.shields.io/badge/Tailwind-6C151E?style=for-the-badge&labelColor=6C151E&logo=tailwindcss&logoColor=F5DABF)
-![Vite](https://img.shields.io/badge/Vite-6C151E?style=for-the-badge&labelColor=6C151E&logo=vite&logoColor=F5DABF)
-![n8n](https://img.shields.io/badge/n8n-backend-6C151E?style=for-the-badge&labelColor=6C151E&logo=n8n&logoColor=F5DABF)
-![Mode](https://img.shields.io/badge/mode-disclosed%20demo-6C151E?style=for-the-badge&labelColor=6C151E)
-
 [**Live demo**](https://edit-theory-concierge-s6ra.vercel.app) · [Backend case study](https://github.com/Samhita1008/edit-theory-agents/tree/main/6-edit-theory-concierge) · [Report an issue](../../issues)
-
-</div>
 
 ---
 
@@ -31,10 +14,6 @@ Restaurants, gyms, salons, parlours, travel agencies: one booking flow for all o
 This is not an internal tool. It is the customer-facing frontend for [Edit Theory](https://github.com/Samhita1008): something a business could hand to its own customers.
 
 ## The flow
-
-<div align="center">
-<img src="./docs/flow.svg" alt="Discover, results, book and status screens" width="100%" />
-</div>
 
 | Screen | What happens |
 |---|---|
@@ -96,11 +75,3 @@ Most automation work is invisible: a workflow humming in the background that onl
 
 - [ ] Onboard a real restaurant partner and switch on WhatsApp confirmation
 - [ ] Activate Google Places discovery
-
----
-
-<div align="center">
-
-Built by **Samhita** · [Edit Theory](https://github.com/Samhita1008)
-
-</div>
